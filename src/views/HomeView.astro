@@ -114,7 +114,10 @@ const jsonLd = {
       <div>
         <div class="sheet-head">
           <h2>{h.servicesTitle}</h2>
-          <a href={href(locale, 'services')} class="link">{h.servicesLink} <Icon name="arrow" size={16} /></a>
+          <div class="head-links">
+            <a href={href(locale, 'services')} class="link">{h.servicesLink} <Icon name="arrow" size={16} /></a>
+            <a href={href(locale, 'installation')} class="link">{t.installation.title} <Icon name="arrow" size={16} /></a>
+          </div>
         </div>
         <ol class="steps">
           {t.services_list.map((s, i) => (
@@ -150,6 +153,9 @@ const jsonLd = {
   .hero-sub .lead { margin-bottom: 28px; }
 
   .manifesto { font-size: clamp(1.45rem, 2.7vw, 2.25rem); line-height: 1.28; letter-spacing: -0.02em; max-width: 30ch; margin: 0; }
+
+  .head-links { display: flex; flex-wrap: wrap; gap: 12px 24px; }
+  .head-links .link { white-space: normal; }
 
   .steps { display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1px solid var(--rule); }
   .steps li { padding: 18px 20px 24px 0; display: grid; gap: 10px; align-content: start; min-width: 0; }

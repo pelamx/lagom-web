@@ -1,0 +1,98 @@
+---
+import Base from '../layouts/Base.astro';
+import Icon from '../components/Icon.astro';
+import ContactSheet from '../components/ContactSheet.astro';
+import { site, whatsappWith } from '../data/site';
+import { useT } from '../i18n';
+
+const { t } = useT(Astro.url);
+const s = t.installation;
+---
+
+<Base title={s.metaTitle} description={s.metaDescription}>
+  <section class="page-head">
+    <div class="container sheet-grid">
+      <div class="sheet-label">{s.label}</div>
+      <div>
+        <h1>{s.title}</h1>
+        <p class="lead">{s.lead}</p>
+        <div class="btn-row cta">
+          <a href={whatsappWith(s.whatsappText)} target="_blank" rel="noopener" class="btn btn-accent">{s.cta} <Icon name="arrow" size={16} /></a>
+          <a href={site.phoneHref} class="btn">{s.call}</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sheet">
+    <div class="container sheet-grid">
+      <h2 class="sheet-label">{s.itemsLabel}</h2>
+      <ul class="rows">
+        {s.items.map((item) => (
+          <li>
+            <h3>{item.title}</h3>
+            <div>
+              <p>{item.text}</p>
+              <a href={whatsappWith(`${s.whatsappText} (${item.title})`)} target="_blank" rel="noopener" class="link">{s.itemCta} <Icon name="arrow" size={16} /></a>
+            </div>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <section class="sheet">
+    <div class="container sheet-grid">
+      <div class="sheet-label">{s.stepsLabel}</div>
+      <div>
+        <h2>{s.stepsTitle}</h2>
+        <ol class="steps">
+          {s.steps.map((step, i) => (
+            <li>
+              <span class="mono muted">{i + 1} / {s.steps.length}</span>
+              <h3>{step.title}</h3>
+              <p>{step.text}</p>
+            </li>
+          ))}
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="sheet">
+    <div class="container sheet-grid">
+      <div class="sheet-label">{s.faqLabel}</div>
+      <div>
+        <h2>{s.faqTitle}</h2>
+        <ul class="rows faq">
+          {s.faq.map((item) => <li><h3>{item.title}</h3><p>{item.text}</p></li>)}
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <ContactSheet title={s.contactTitle} />
+</Base>
+
+<style>
+  .cta { margin-top: 28px; }
+  .rows { border-top: 1px solid var(--rule); }
+  .rows li {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
+    gap: 24px;
+    align-items: baseline;
+    padding: 28px 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .rows p, .steps p { color: var(--ink-2); max-width: 48ch; }
+  .rows .link { margin-top: 12px; }
+  .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 32px; }
+  .steps li { border-top: 1px solid var(--rule); padding-top: 16px; }
+  .steps h3 { margin: 8px 0; }
+  .faq { margin-top: 32px; }
+  @media (max-width: 800px) {
+    .rows li { grid-template-columns: 1fr; gap: 8px; }
+    .steps { grid-template-columns: 1fr; }
+  }
+</style>

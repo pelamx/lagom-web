@@ -1,7 +1,7 @@
 /** Turkish: the source dictionary. Every other locale has exactly this shape. */
 export default {
   meta: {
-    tagline: 'Grundfos Yetkili Bayi',
+    tagline: 'Grundfos Yetkili Bayi İstanbul',
     description:
       'Lagom Mühendislik, Grundfos yetkili bayi olarak binalar, endüstri ve altyapı için pompa ve su sistemlerinin seçimini, tedarikini ve servisini sağlar.',
   },
@@ -18,6 +18,7 @@ export default {
     products: 'Ürünler',
     solutions: 'Uygulama Alanları',
     services: 'Hizmetler',
+    installation: 'Montaj ve Tadilat',
     about: 'Hakkımızda',
     contact: 'İletişim',
   },
@@ -92,7 +93,7 @@ export default {
   },
 
   products: {
-    metaTitle: 'Ürünler',
+    metaTitle: 'Pompa, Hidrofor ve Isıtma Ürünleri',
     metaDescription: 'Viessmann, Buderus, Bosch, Alfa Laval, Grundfos, FAF ve Rehau: kazandan pompaya, vanadan boruya bir tesisatın tüm halkaları.',
     label: 'Ürünler',
     count: (n: number) => `(${n} marka)`,
@@ -121,7 +122,7 @@ export default {
   },
 
   solutions: {
-    metaTitle: 'Uygulama Alanları',
+    metaTitle: 'Grundfos Pompa Uygulama Alanları',
     metaDescription: 'Bireysel ve ticari binalar, endüstriyel tesisler, kentsel atık su ve su temini için Grundfos pompa çözümleri.',
     label: 'Uygulama alanları',
     title: 'Her ölçekte doğru sistem',
@@ -135,8 +136,8 @@ export default {
   },
 
   services: {
-    metaTitle: 'Hizmetler',
-    metaDescription: 'Pompa ve hidrofor sistemlerinde seçim, projelendirme, Grundfos ürün tedariki, devreye alma, bakım ve servis.',
+    metaTitle: 'İstanbul Pompa ve Hidrofor Servisi, Bakım',
+    metaDescription: 'İstanbul’da pompa ve hidrofor sistemlerinde seçim, projelendirme, Grundfos ürün tedariki, devreye alma, bakım ve servis.',
     label: 'Hizmetler',
     title: 'Seçimden bakıma kadar tek muhatap',
     lead: 'Pompayı satıp bırakmıyoruz. Doğru seçilmesi, doğru kurulması ve uzun yıllar verimli çalışması için sürecin her adımında yanınızdayız.',
@@ -152,6 +153,42 @@ export default {
       'Uzaktan izleme ve kontrol çözümleri',
     ],
     contactTitle: 'Servis veya bakım mı gerekiyor? Arayın, en kısa sürede dönelim.',
+  },
+
+  installation: {
+    metaTitle: 'İstanbul Mekanik Montaj ve Tadilat',
+    metaDescription: 'Mekanik montaj, tadilat, yangın ve ısıtma-soğutma tesisatı. İstanbul’da keşif ve teklif için WhatsApp’tan yazın.',
+    label: 'Grundfos ve Alfa Laval yetkili bayisi',
+    title: 'Mekanik montaj, tadilat ve tamirat',
+    lead: 'Yangın, ısıtma ve soğutma tesisatında keşiften devreye almaya tek muhatap. Fotoğraf gönderin, işinizi konuşalım.',
+    cta: 'WhatsApp’tan keşif iste',
+    call: 'Hemen ara',
+    itemCta: 'WhatsApp’tan teklif al',
+    whatsappText: 'Merhaba, keşif ve teklif istiyorum.',
+    itemsLabel: 'Hizmetlerimiz',
+    items: [
+      { title: 'Mekanik montaj', text: 'Kazan dairesi, pompa, boru, vana ve eşanjör montajı; devreye alma.' },
+      { title: 'Mekanik tadilat', text: 'Eski kazan dairesi ve tesisatın yenilenmesi, pompa ve hat değişimi.' },
+      { title: 'Tamirat ve arıza', text: 'Su kaçağı, basınç düşüklüğü, hidrofor ve sirkülasyon pompası arızaları.' },
+      { title: 'Yangın tesisatı', text: 'Yangın pompası, dolap ve hat montajı; mevcut sistem kontrolü ve eksik giderme.' },
+      { title: 'Isıtma ve soğutma', text: 'Kazan, ısı pompası, yerden ısıtma ve soğutma hatları.' },
+      { title: 'Pompa ve eşanjör servisi', text: 'Grundfos pompa ve Alfa Laval eşanjör satışı, bakımı ve servisi.' },
+    ],
+    stepsLabel: 'Süreç',
+    stepsTitle: 'Nasıl çalışıyoruz?',
+    steps: [
+      { title: 'Yazın veya arayın', text: 'İşi ve konumu anlatın.' },
+      { title: 'Keşif ve teklif', text: 'Yerinde inceler, yazılı teklif veririz.' },
+      { title: 'Montaj ve teslim', text: 'Sistemi çalışır hâlde teslim ederiz.' },
+    ],
+    faqLabel: 'SSS',
+    faqTitle: 'Sık sorulan sorular',
+    faq: [
+      { title: 'Keşif için ne göndermeliyim?', text: 'Konumunuzu, işin kısa tarifini ve varsa fotoğrafları WhatsApp’tan yazın.' },
+      { title: 'Hangi binalara hizmet veriyorsunuz?', text: 'Apartman ve siteler, oteller, iş yerleri ve endüstriyel tesisler.' },
+      { title: 'Bakım sözleşmesi yapıyor musunuz?', text: 'Bütün sisteminiz için periyodik bakım yapıyoruz.' },
+    ],
+    contactTitle: 'Keşif için bize yazın',
   },
 
   about: {
@@ -177,7 +214,7 @@ export default {
   },
 
   grundfos: {
-    metaTitle: 'Grundfos Yetkili Bayi',
+    metaTitle: 'Grundfos Yetkili Bayi İstanbul',
     metaDescription: 'Lagom Mühendislik, İstanbul’da Grundfos yetkili bayi. Orijinal Grundfos ürünleri, satış sonrası destek ve teknik servis.',
     label: 'Grundfos',
     title: 'Grundfos yetkili bayi',

@@ -2,7 +2,7 @@ import type tr from './tr';
 
 const en: typeof tr = {
   meta: {
-    tagline: 'Authorised Grundfos Dealer',
+    tagline: 'Authorised Grundfos Dealer in Istanbul',
     description:
       'Lagom Mühendislik is an authorised Grundfos dealer in Istanbul. We select, supply, commission and service pump and water systems for buildings, industry and infrastructure.',
   },
@@ -19,6 +19,7 @@ const en: typeof tr = {
     products: 'Products',
     solutions: 'Applications',
     services: 'Services',
+    installation: 'Installation & Renovation',
     about: 'About',
     contact: 'Contact',
   },
@@ -93,7 +94,7 @@ const en: typeof tr = {
   },
 
   products: {
-    metaTitle: 'Products',
+    metaTitle: 'Pumps, Booster Sets and Heating Products',
     metaDescription: 'Viessmann, Buderus, Bosch, Alfa Laval, Grundfos, FAF and Rehau: every link of a building services system, from boiler to pump, valve to pipe.',
     label: 'Products',
     count: (n: number) => `(${n} brands)`,
@@ -122,7 +123,7 @@ const en: typeof tr = {
   },
 
   solutions: {
-    metaTitle: 'Applications',
+    metaTitle: 'Grundfos Pump Applications',
     metaDescription: 'Grundfos pump solutions for residential and commercial buildings, industrial facilities, municipal wastewater and water supply.',
     label: 'Applications',
     title: 'The right system at every scale',
@@ -136,7 +137,7 @@ const en: typeof tr = {
   },
 
   services: {
-    metaTitle: 'Services',
+    metaTitle: 'Pump Service and Maintenance in Istanbul',
     metaDescription: 'Selection, design, Grundfos product supply, commissioning, maintenance and service for pump and booster systems.',
     label: 'Services',
     title: 'One partner from selection to maintenance',
@@ -153,6 +154,42 @@ const en: typeof tr = {
       'Remote monitoring and control solutions',
     ],
     contactTitle: 'Need service or maintenance? Call us and we’ll get back to you as soon as possible.',
+  },
+
+  installation: {
+    metaTitle: 'Mechanical Installation and Renovation in Istanbul',
+    metaDescription: 'Mechanical installation, renovation, fire protection, heating and cooling pipework. Message us on WhatsApp for a site survey and quote in Istanbul.',
+    label: 'Authorised Grundfos and Alfa Laval dealer',
+    title: 'Mechanical installation, renovation and repair',
+    lead: 'One point of contact for fire protection, heating and cooling systems, from site survey to commissioning. Send us photos and let’s talk about the job.',
+    cta: 'Request a survey on WhatsApp',
+    call: 'Call now',
+    itemCta: 'Get a quote on WhatsApp',
+    whatsappText: 'Hello, I would like a site survey and a quote.',
+    itemsLabel: 'Our services',
+    items: [
+      { title: 'Mechanical installation', text: 'Installation of boiler rooms, pumps, pipes, valves and heat exchangers; commissioning.' },
+      { title: 'Mechanical renovation', text: 'Renewal of old boiler rooms and pipework, pump and line replacement.' },
+      { title: 'Repairs and faults', text: 'Water leaks, low pressure, booster set and circulator pump faults.' },
+      { title: 'Fire protection systems', text: 'Installation of fire pumps, hose cabinets and lines; checking existing systems and correcting deficiencies.' },
+      { title: 'Heating and cooling', text: 'Boilers, heat pumps, underfloor heating and cooling lines.' },
+      { title: 'Pump and heat exchanger service', text: 'Sales, maintenance and service of Grundfos pumps and Alfa Laval heat exchangers.' },
+    ],
+    stepsLabel: 'Process',
+    stepsTitle: 'How we work',
+    steps: [
+      { title: 'Message or call', text: 'Tell us about the job and its location.' },
+      { title: 'Survey and quote', text: 'We inspect on site and give a written quote.' },
+      { title: 'Installation and handover', text: 'We hand the system over in working order.' },
+    ],
+    faqLabel: 'FAQ',
+    faqTitle: 'Frequently asked questions',
+    faq: [
+      { title: 'What should I send for a survey?', text: 'Send your location, a short description of the job and any photos on WhatsApp.' },
+      { title: 'Which buildings do you serve?', text: 'Apartment buildings and housing complexes, hotels, workplaces and industrial facilities.' },
+      { title: 'Do you offer maintenance contracts?', text: 'We carry out periodic maintenance for your entire system.' },
+    ],
+    contactTitle: 'Message us for a site survey',
   },
 
   about: {
@@ -178,7 +215,7 @@ const en: typeof tr = {
   },
 
   grundfos: {
-    metaTitle: 'Authorised Grundfos Dealer',
+    metaTitle: 'Authorised Grundfos Dealer in Istanbul',
     metaDescription: 'Lagom Mühendislik is an authorised Grundfos dealer in Istanbul. Genuine Grundfos products, after-sales support and technical service.',
     label: 'Grundfos',
     title: 'Authorised Grundfos dealer',

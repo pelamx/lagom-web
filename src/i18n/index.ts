@@ -19,14 +19,16 @@ export const languages: Record<Locale, { label: string; name: string; og: string
 export const dict = { tr, en, ru, uz };
 export type Dict = typeof tr;
 
-export type PageKey = 'home' | 'products' | 'solutions' | 'services' | 'about' | 'grundfos' | 'contact';
+export type PageKey = 'home' | 'products' | 'solutions' | 'services' | 'installation' | 'about' | 'grundfos' | 'contact';
 
 // Turkish keeps its own path names; every other language uses the English ones under its prefix.
 const segments: Record<'tr' | 'intl', Record<PageKey, string>> = {
-  tr: { home: '', products: 'urunler', solutions: 'uygulama-alanlari', services: 'hizmetler', about: 'hakkimizda', grundfos: 'grundfos', contact: 'iletisim' },
-  intl: { home: '', products: 'products', solutions: 'applications', services: 'services', about: 'about', grundfos: 'grundfos', contact: 'contact' },
+  tr: { home: '', products: 'urunler', solutions: 'uygulama-alanlari', services: 'hizmetler', installation: 'mekanik-montaj-tadilat', about: 'hakkimizda', grundfos: 'grundfos', contact: 'iletisim' },
+  intl: { home: '', products: 'products', solutions: 'applications', services: 'services', installation: 'mechanical-installation', about: 'about', grundfos: 'grundfos', contact: 'contact' },
 };
 const group = (l: Locale) => (l === 'tr' ? 'tr' : 'intl');
+
+export const pageKeys = Object.keys(segments.tr) as PageKey[];
 
 /** Path segment for a page in a locale (no base, no locale prefix). */
 export const segment = (l: Locale, key: PageKey) => segments[group(l)][key];
@@ -38,14 +40,14 @@ export const solutionSlug = (l: Locale, id: string) => {
 };
 
 /**
- * Link to a page in a locale, with the site base applied.
+ * Link to a page in a locale, with the site base applied. Ends in a slash: the host redirects slashless URLs.
  * `slug` is a product slug, or a solution id (Turkish slug) for `solutions`.
  */
 export function href(l: Locale, key: PageKey, slug?: string, suffix = '') {
   const prefix = l === defaultLocale ? '' : l;
   const s = slug && key === 'solutions' ? solutionSlug(l, slug) : slug;
   const path = [prefix, segment(l, key), s].filter(Boolean).join('/');
-  return url(`/${path}`.replace(/\/+$/, '') || '/') + suffix;
+  return url(path ? `/${path}/` : '/') + suffix;
 }
 
 /** Works out locale, page and slug from a URL, so any component can find its language and the page's twins. */

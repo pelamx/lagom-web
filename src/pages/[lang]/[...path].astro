@@ -9,6 +9,7 @@ import ProductView from '../../views/ProductView.astro';
 import SolutionsView from '../../views/SolutionsView.astro';
 import SolutionView from '../../views/SolutionView.astro';
 import ServicesView from '../../views/ServicesView.astro';
+import InstallationView from '../../views/InstallationView.astro';
 import AboutView from '../../views/AboutView.astro';
 import GrundfosView from '../../views/GrundfosView.astro';
 import ContactView from '../../views/ContactView.astro';
@@ -37,6 +38,7 @@ export function getStaticPaths() {
           props: { view: 'solution', solution },
         })),
         page('services'),
+        page('installation'),
         page('about'),
         page('grundfos'),
         page('contact'),
@@ -53,6 +55,7 @@ const { view, product, solution } = Astro.props as Props;
 {view === 'solutions' && <SolutionsView />}
 {view === 'solution' && <SolutionView solution={solution!} />}
 {view === 'services' && <ServicesView />}
+{view === 'installation' && <InstallationView />}
 {view === 'about' && <AboutView />}
 {view === 'grundfos' && <GrundfosView />}
 {view === 'contact' && <ContactView />}

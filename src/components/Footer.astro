@@ -8,6 +8,7 @@ import { useT, href } from '../i18n';
 const { locale, t } = useT(Astro.url);
 const company = [
   { label: t.nav.services, href: href(locale, 'services') },
+  { label: t.nav.installation, href: href(locale, 'installation') },
   { label: t.nav.about, href: href(locale, 'about') },
   { label: t.nav.contact, href: href(locale, 'contact') },
 ];

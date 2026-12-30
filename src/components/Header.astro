@@ -10,6 +10,7 @@ const nav: { key: PageKey; label: string }[] = [
   { key: 'products', label: t.nav.products },
   { key: 'solutions', label: t.nav.solutions },
   { key: 'services', label: t.nav.services },
+  { key: 'installation', label: t.nav.installation },
   { key: 'about', label: t.nav.about },
   { key: 'contact', label: t.nav.contact },
 ];
@@ -171,13 +172,13 @@ const langs = alternates(Astro.url);
     :global(:root:not([data-theme='light'])) .i-moon { display: none; }
   }
 
-  @media (max-width: 1180px) {
+  @media (max-width: 1280px) {
     .header-inner { gap: 28px; }
     .nav ul { gap: 18px; }
     .nav ul a { font-size: 0.9rem; }
   }
 
-  @media (max-width: 1120px) {
+  @media (max-width: 1180px) {
     .header-inner { justify-content: space-between; gap: 12px; }
     .menu-btn { display: inline-grid; }
     .nav {

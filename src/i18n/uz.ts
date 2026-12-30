@@ -3,7 +3,7 @@ import type tr from './tr';
 /** Uzbek, Latin script. */
 const uz: typeof tr = {
   meta: {
-    tagline: 'Grundfos rasmiy dileri',
+    tagline: 'Istanbuldagi Grundfos rasmiy dileri',
     description:
       'Lagom Mühendislik — Istanbuldagi Grundfos rasmiy dileri. Binolar, sanoat va infratuzilma uchun nasos va suv tizimlarini tanlaymiz, yetkazib beramiz, ishga tushiramiz va xizmat ko‘rsatamiz.',
   },
@@ -20,6 +20,7 @@ const uz: typeof tr = {
     products: 'Mahsulotlar',
     solutions: 'Qo‘llanilishi',
     services: 'Xizmatlar',
+    installation: 'Montaj va ta’mirlash',
     about: 'Biz haqimizda',
     contact: 'Aloqa',
   },
@@ -94,7 +95,7 @@ const uz: typeof tr = {
   },
 
   products: {
-    metaTitle: 'Mahsulotlar',
+    metaTitle: 'Nasoslar, gidroforlar va isitish mahsulotlari',
     metaDescription: 'Viessmann, Buderus, Bosch, Alfa Laval, Grundfos, FAF va Rehau: qozondan nasosgacha, armaturadan quvurgacha muhandislik tizimining barcha halqalari.',
     label: 'Mahsulotlar',
     count: (n: number) => `(${n} ta brend)`,
@@ -123,7 +124,7 @@ const uz: typeof tr = {
   },
 
   solutions: {
-    metaTitle: 'Qo‘llanilishi',
+    metaTitle: 'Grundfos nasoslarining qo‘llanilishi',
     metaDescription: 'Turar joy va tijorat binolari, sanoat korxonalari, shahar oqova suvlari va suv ta’minoti uchun Grundfos nasos yechimlari.',
     label: 'Qo‘llanilishi',
     title: 'Har qanday miqyosda to‘g‘ri tizim',
@@ -137,7 +138,7 @@ const uz: typeof tr = {
   },
 
   services: {
-    metaTitle: 'Xizmatlar',
+    metaTitle: 'Istanbulda nasos servisi va texnik xizmat',
     metaDescription: 'Nasos va bosim oshirish tizimlarini tanlash, loyihalash, Grundfos mahsulotlarini yetkazib berish, ishga tushirish, texnik xizmat va servis.',
     label: 'Xizmatlar',
     title: 'Tanlashdan texnik xizmatgacha — bitta hamkor',
@@ -154,6 +155,42 @@ const uz: typeof tr = {
       'Masofaviy monitoring va boshqaruv yechimlari',
     ],
     contactTitle: 'Servis yoki texnik xizmat kerakmi? Qo‘ng‘iroq qiling, imkon qadar tez javob beramiz.',
+  },
+
+  installation: {
+    metaTitle: 'Istanbulda muhandislik tizimlari montaji va rekonstruksiyasi',
+    metaDescription: 'Muhandislik tizimlari montaji va rekonstruksiyasi, yong‘in, isitish va sovutish tizimlari. Istanbulda ko‘rik va narx taklifi uchun WhatsApp orqali yozing.',
+    label: 'Grundfos va Alfa Laval rasmiy dileri',
+    title: 'Muhandislik tizimlari montaji, rekonstruksiyasi va ta’miri',
+    lead: 'Yong‘in, isitish va sovutish tizimlarida ko‘rikdan ishga tushirishgacha yagona hamkor. Rasm yuboring, ishingizni muhokama qilamiz.',
+    cta: 'WhatsApp orqali ko‘rik so‘rash',
+    call: 'Qo‘ng‘iroq qilish',
+    itemCta: 'WhatsApp orqali narx so‘rash',
+    whatsappText: 'Assalomu alaykum, ko‘rik va narx taklifi kerak.',
+    itemsLabel: 'Xizmatlarimiz',
+    items: [
+      { title: 'Montaj', text: 'Qozonxona, nasos, quvur, armatura va issiqlik almashtirgich montaji; ishga tushirish.' },
+      { title: 'Rekonstruksiya', text: 'Eski qozonxona va quvurlarni yangilash, nasos va liniyalarni almashtirish.' },
+      { title: 'Ta’mirlash va nosozliklar', text: 'Suv sizishi, past bosim, gidrofor va sirkulyatsiya nasoslari nosozliklari.' },
+      { title: 'Yong‘in tizimlari', text: 'Yong‘in nasosi, shkafi va liniyalari montaji; mavjud tizimni tekshirish va kamchiliklarni bartaraf etish.' },
+      { title: 'Isitish va sovutish', text: 'Qozon, issiqlik nasosi, pol isitish va sovutish liniyalari.' },
+      { title: 'Nasos va issiqlik almashtirgich servisi', text: 'Grundfos nasoslari va Alfa Laval issiqlik almashtirgichlarini sotish, texnik xizmat va servis.' },
+    ],
+    stepsLabel: 'Jarayon',
+    stepsTitle: 'Qanday ishlaymiz?',
+    steps: [
+      { title: 'Yozing yoki qo‘ng‘iroq qiling', text: 'Ish va manzil haqida ayting.' },
+      { title: 'Ko‘rik va taklif', text: 'Joyida ko‘rib chiqib, yozma taklif beramiz.' },
+      { title: 'Montaj va topshirish', text: 'Tizimni ishlaydigan holatda topshiramiz.' },
+    ],
+    faqLabel: 'Savollar',
+    faqTitle: 'Ko‘p so‘raladigan savollar',
+    faq: [
+      { title: 'Ko‘rik uchun nima yuborishim kerak?', text: 'WhatsApp orqali manzilingizni, ishning qisqa tavsifini va bo‘lsa rasmlarni yuboring.' },
+      { title: 'Qaysi binolarga xizmat ko‘rsatasiz?', text: 'Ko‘p qavatli uylar va turar joy majmualari, mehmonxonalar, ish joylari va sanoat obyektlari.' },
+      { title: 'Texnik xizmat shartnomasi tuzasizmi?', text: 'Butun tizimingizga davriy texnik xizmat ko‘rsatamiz.' },
+    ],
+    contactTitle: 'Ko‘rik uchun bizga yozing',
   },
 
   about: {
@@ -179,7 +216,7 @@ const uz: typeof tr = {
   },
 
   grundfos: {
-    metaTitle: 'Grundfos rasmiy dileri',
+    metaTitle: 'Istanbuldagi Grundfos rasmiy dileri',
     metaDescription: 'Lagom Mühendislik — Istanbuldagi Grundfos rasmiy dileri. Original Grundfos mahsulotlari, sotuvdan keyingi yordam va texnik servis.',
     label: 'Grundfos',
     title: 'Grundfos rasmiy dileri',

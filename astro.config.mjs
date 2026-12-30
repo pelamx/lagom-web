@@ -5,7 +5,7 @@ import { solutions } from './src/data/solutions.ts';
 // SITE / BASE_PATH are set by the GitHub Pages workflow; locally and on the real domain the site lives at the root.
 const site = process.env.SITE ?? 'https://lagommuhendislik.com';
 const base = process.env.BASE_PATH ?? '/';
-const withBase = (path) => `${base.replace(/\/$/, '')}${path}`;
+const withBase = (path) => `${base.replace(/\/$/, '')}${path.replace(/([^/])(#|$)/, '$1/$2')}`;
 
 // Old lagommuhendislik.com URLs → new pages, so existing links and search results keep working.
 const legacy = {

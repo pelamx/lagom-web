@@ -13,6 +13,9 @@ const { product } = Astro.props;
 const { locale, t } = useT(Astro.url);
 const text = t.productData[product.slug as keyof typeof t.productData];
 
+// Every catalogue product is a Grundfos; people search with the brand name.
+const seoName = text.name.includes('Grundfos') ? text.name : `Grundfos ${text.name}`;
+
 const index = products.indexOf(product);
 const code = productCode(product);
 const usedIn = solutions.filter((s) => s.products.includes(product.slug));
@@ -20,7 +23,7 @@ const others = [...products.slice(index + 1), ...products.slice(0, index)].slice
 const quoteHref = href(locale, 'contact', undefined, `?urun=${encodeURIComponent(text.name)}#teklif`);
 ---
 
-<Base title={`${text.name} – ${text.category}`} description={text.summary} image={product.image}>
+<Base title={`${seoName} – ${text.category}`} description={text.summary} image={product.image}>
   <section class="page-head">
     <div class="container">
       <nav class="crumbs" aria-label={t.ui.breadcrumb}>
